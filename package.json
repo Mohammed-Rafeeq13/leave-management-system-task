@@ -1,0 +1,33 @@
+{
+  "name": "mini-leave-management-system",
+  "version": "1.0.0",
+  "description": "MVP Leave Management System (Node.js + Express + SQLite)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "initdb": "node scripts/initdb.js"
+  },
+  "keywords": [
+    "express",
+    "sqlite",
+    "leave",
+    "management",
+    "HR"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "date-fns": "^3.6.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

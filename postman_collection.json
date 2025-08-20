@@ -1,0 +1,179 @@
+{
+  "info": {
+    "name": "Mini Leave Management System",
+    "_postman_id": "e6f8ae36-7f3b-4e1c-9e91-collection",
+    "description": "Collection for LMS MVP",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/health",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "health"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Add Employee",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Asha Rao\", \"email\": \"asha@acme.com\", \"department\": \"Engineering\", \"joiningDate\": \"2025-01-15\"}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/employees",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "employees"
+          ]
+        }
+      }
+    },
+    {
+      "name": "List Employees",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/employees",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "employees"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Apply Leave",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"employeeId\": 1, \"startDate\": \"2025-01-20\", \"endDate\": \"2025-01-23\", \"reason\": \"Family event\", \"type\": \"ANNUAL\"}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/leaves/apply",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "leaves",
+            "apply"
+          ]
+        }
+      }
+    },
+    {
+      "name": "List Leaves",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/leaves",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "leaves"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Approve Leave #1",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/leaves/1/approve",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "leaves",
+            "1",
+            "approve"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Reject Leave #1",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/leaves/1/reject",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "leaves",
+            "1",
+            "reject"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Leave Balance (Emp 1)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/employees/1/leave-balance",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "employees",
+            "1",
+            "leave-balance"
+          ]
+        }
+      }
+    }
+  ]
+}
